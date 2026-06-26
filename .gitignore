@@ -1,0 +1,17 @@
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE 配置
+.idea/
+.vscode/
+
+# 数据文件（如果不想上传，取消下面注释）
+*.csv
+jdata_action.csv
